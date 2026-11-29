@@ -35,3 +35,9 @@ kaggle_upload/
 .vscode/
 .idea/
 .claude/
+
+# Demo (Hugging Face Space) — local test venv and model symlinks/checkpoints;
+# checkpoints are uploaded straight to the Space, not committed to GitHub
+demo/.venv_demo/
+demo/models/
+
